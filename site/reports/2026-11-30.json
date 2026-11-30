@@ -1,0 +1,139 @@
+{
+  "date": "2026-11-30",
+  "collected_at": "2026-11-30T03:49:51.163701+00:00",
+  "record_count": 42,
+  "item_signals": [
+    [
+      "이 가방",
+      3
+    ],
+    [
+      "체인 키링",
+      2
+    ],
+    [
+      "팔찌 키링",
+      2
+    ],
+    [
+      "스웨터 키링",
+      2
+    ],
+    [
+      "에어팟 파우치",
+      2
+    ],
+    [
+      "배색 파우치",
+      2
+    ],
+    [
+      "트리 키링",
+      2
+    ],
+    [
+      "만들어 가방",
+      1
+    ],
+    [
+      "나만의 키링",
+      1
+    ],
+    [
+      "체리 키링",
+      1
+    ]
+  ],
+  "top_channels": [
+    {
+      "channel_title": "행운클로버",
+      "channel_url": "https://www.youtube.com/channel/UCC0x45_bnlgwhnKZBea1-9w",
+      "subscriber_count": 61100,
+      "total_views": 228263,
+      "relevant_video_count": 1,
+      "cover_video_id": "sCg_NYhjr08",
+      "cover_is_short": true
+    },
+    {
+      "channel_title": "6시내다육",
+      "channel_url": "https://www.youtube.com/channel/UCRl6jyjSKTRF7EeYGW0zbcw",
+      "subscriber_count": 51500,
+      "total_views": 2715,
+      "relevant_video_count": 1,
+      "cover_video_id": "ITApSMPJwPc",
+      "cover_is_short": false
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "xK6DjVmGMlM",
+      "title": "악세서리/크리스마스 장식품 초저렴 라이브방송 / 강우마켓 🎄✨️",
+      "channel_title": "강우마켓 [악세서리]",
+      "channel_url": "https://www.youtube.com/channel/UCgL-kkhYFZSEAXMG1kPjbhg",
+      "url": "https://www.youtube.com/watch?v=xK6DjVmGMlM",
+      "published_at": "2026-11-25T08:55:34Z",
+      "view_count": 3394,
+      "views_per_hour": 29.54,
+      "embeddable": true,
+      "is_short": false,
+      "rising": true
+    },
+    {
+      "video_id": "JKet19m_A7Q",
+      "title": "그냥 생각없이 비즈키링 만들기💭🫧",
+      "channel_title": "베리",
+      "channel_url": "https://www.youtube.com/channel/UCPk5CvyS944zvrypY-tXbBg",
+      "url": "https://www.youtube.com/watch?v=JKet19m_A7Q",
+      "published_at": "2026-11-29T04:49:46Z",
+      "view_count": 616,
+      "views_per_hour": 26.78,
+      "embeddable": true,
+      "is_short": true,
+      "rising": true
+    },
+    {
+      "video_id": "PsQXZGgAPEY",
+      "title": "라일락 닮은 비즈키링 만들기 #beads #diy #비즈 #비즈공예 #라일락 #라일락꽃 #비즈키링만들기 #비즈키링 #키링 #닮음 #몽글몽글 #만들기",
+      "channel_title": "몽글몽글",
+      "channel_url": "https://www.youtube.com/channel/UC1YcEEmncoknlmcynA0hp7A",
+      "url": "https://www.youtube.com/watch?v=PsQXZGgAPEY",
+      "published_at": "2026-11-27T08:14:48Z",
+      "view_count": 1339,
+      "views_per_hour": 19.81,
+      "embeddable": true,
+      "is_short": true,
+      "rising": true
+    },
+    {
+      "video_id": "fL7T94gWXm4",
+      "title": "🍓 귀여움 폭발! 딸기 손뜨개 에어팟 파우치 만들기 🧶💕 #shorts",
+      "channel_title": "몽글뜨개",
+      "channel_url": "https://www.youtube.com/channel/UCWsrvkr9M6jRdrjDLhDQIVQ",
+      "url": "https://www.youtube.com/watch?v=fL7T94gWXm4",
+      "published_at": "2026-11-26T09:20:22Z",
+      "view_count": 1436,
+      "views_per_hour": 15.87,
+      "embeddable": true,
+      "is_short": true,
+      "rising": true
+    },
+    {
+      "video_id": "UwYMD73Xp70",
+      "title": "집에서 1분 만에 만드는 행운 부적 매듭 #핸드메이드 #매듭",
+      "channel_title": "손끝의 마법",
+      "channel_url": "https://www.youtube.com/channel/UCVezVkVIKlG7fwmMfwK4lXw",
+      "url": "https://www.youtube.com/watch?v=UwYMD73Xp70",
+      "published_at": "2026-11-24T00:42:29Z",
+      "view_count": 2200,
+      "views_per_hour": 14.95,
+      "embeddable": true,
+      "is_short": true,
+      "rising": true
+    }
+  ],
+  "ideas": [
+    "반응이 반복되는 아이템을 1인 제작 시간과 재료비 기준으로 다시 계산한다.",
+    "완성품만 보여주기보다 짧은 제작 과정, 포장, 선물 상황을 함께 보여주는 포맷을 시험한다.",
+    "소규모 채널 급상승 영상은 첫 3초의 소재와 썸네일 문구를 기록해 다음 상품 영상에 적용한다."
+  ]
+}
