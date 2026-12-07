@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-07",
+  "collected_at": "2026-12-07T03:52:42.650175+00:00",
+  "record_count": 45,
+  "item_signals": [
+    [
+      "트리 키링",
+      2
+    ],
+    [
+      "눈꽃 키링",
+      2
+    ],
+    [
+      "다이어리와 키링",
+      2
+    ],
+    [
+      "뜨개 파우치",
+      2
+    ],
+    [
+      "송이 파우치",
+      2
+    ],
+    [
+      "도전해보는 끈갈피",
+      1
+    ],
+    [
+      "비즈공예에서는 끈갈피",
+      1
+    ],
+    [
+      "올겨울 가방",
+      1
+    ],
+    [
+      "단추 키링",
+      1
+    ],
+    [
+      "조합으로 키링",
+      1
+    ]
+  ],
+  "top_channels": [
+    {
+      "channel_title": "바늘이야기 김대리 DAERI KIM",
+      "channel_url": "https://www.youtube.com/channel/UCq_Ep9xux4bX_cgBJLf9Pfw",
+      "subscriber_count": 518000,
+      "total_views": 19680,
+      "relevant_video_count": 1,
+      "cover_video_id": "k-fPJ5ZF6C4",
+      "cover_is_short": true
+    },
+    {
+      "channel_title": "쪼만한마을jjomanhan",
+      "channel_url": "https://www.youtube.com/channel/UCAAoF2T0cwxKxlApUZ8TmVw",
+      "subscriber_count": 495000,
+      "total_views": 1891,
+      "relevant_video_count": 1,
+      "cover_video_id": "kSp8YDfIXGc",
+      "cover_is_short": false
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "xbecBO-Ug-4",
+      "title": "흩어져만 가는 파편을 움켜쥐고 ✶ Patchwork Muffler | Diary Setup",
+      "channel_title": "페일 블랙 Pale Black",
+      "channel_url": "https://www.youtube.com/channel/UCIpxEtdBm4nrZ5hNAgg19AA",
+      "url": "https://www.youtube.com/watch?v=xbecBO-Ug-4",
+      "published_at": "2026-12-04T10:59:56Z",
+      "view_count": 3073,
+      "views_per_hour": 47.36,
+      "embeddable": true,
+      "is_short": false,
+      "rising": true
+    },
+    {
+      "video_id": "w7uzWFod1AM",
+      "title": "졸업 (미리) 축하드려요!🥳 #졸업 #비즈키링만들기 #비즈키링 #shorts #shortsfeed",
+      "channel_title": "유은🍀",
+      "channel_url": "https://www.youtube.com/channel/UCOcu3eKQOKGHPiHW5brEveQ",
+      "url": "https://www.youtube.com/watch?v=w7uzWFod1AM",
+      "published_at": "2026-12-06T07:38:07Z",
+      "view_count": 927,
+      "views_per_hour": 45.79,
+      "embeddable": true,
+      "is_short": true,
+      "rising": true
+    },
+    {
+      "video_id": "uQs8MGEGr1I",
+      "title": "햄스터 비즈키링 만들기 (도대체 몆일만에 돌아온거냐) #비즈계 #beads #비즈키링 #비즈키링만들기 #햄스터 #쉽게만들기",
+      "channel_title": "샌드",
+      "channel_url": "https://www.youtube.com/channel/UCBJS_-uDfgYc4qwEoh4AJOg",
+      "url": "https://www.youtube.com/watch?v=uQs8MGEGr1I",
+      "published_at": "2026-12-02T22:59:48Z",
+      "view_count": 3485,
+      "views_per_hour": 34.55,
+      "embeddable": true,
+      "is_short": true,
+      "rising": true
+    },
+    {
+      "video_id": "sxpi1aB6WgY",
+      "title": "드디어 스마트스토어 오픈했어요!🎉❤️ 느리지만 하나씩 이루어가는 중ㅣ일주일할인ㅣ손수건 출시 l업사이클링ㅣ공방 브이로그ㅣ성남패브릭샵ㅣ핸드메이드샵ㅣ스토어팜이벤트",
+      "channel_title": "단비공작소",
+      "channel_url": "https://www.youtube.com/channel/UCCOwyCWIKRc-PXHYQsvZXHw",
+      "url": "https://www.youtube.com/watch?v=sxpi1aB6WgY",
+      "published_at": "2026-11-30T06:55:29Z",
+      "view_count": 5051,
+      "views_per_hour": 30.62,
+      "embeddable": true,
+      "is_short": false,
+      "rising": true
+    },
+    {
+      "video_id": "ULziqDjrglo",
+      "title": "스마트스토어 오픈 2주 후기🏠｜첫 매출 공개부터 원단·포장재 구입처까지 | 도매? 소매? | 준비 하려는 사장님들 보세요🌀| 핸드매이드 쇼핑몰 1인 사장 ",
+      "channel_title": "시시요 Seesiyo ",
+      "channel_url": "https://www.youtube.com/channel/UCySEeKa-tlmqOUSYq2Ci8pg",
+      "url": "https://www.youtube.com/watch?v=ULziqDjrglo",
+      "published_at": "2026-12-05T05:05:31Z",
+      "view_count": 1210,
+      "views_per_hour": 25.86,
+      "embeddable": true,
+      "is_short": false,
+      "rising": true
+    }
+  ],
+  "ideas": [
+    "반응이 반복되는 아이템을 1인 제작 시간과 재료비 기준으로 다시 계산한다.",
+    "완성품만 보여주기보다 짧은 제작 과정, 포장, 선물 상황을 함께 보여주는 포맷을 시험한다.",
+    "소규모 채널 급상승 영상은 첫 3초의 소재와 썸네일 문구를 기록해 다음 상품 영상에 적용한다."
+  ]
+}
